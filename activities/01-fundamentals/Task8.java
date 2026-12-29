@@ -1,3 +1,7 @@
+/*
+ * Task 8: Variable Arguments and Cumulative Sums
+ */
+
 public class Task8 {
 
     public static int sumAll(int... nums) {

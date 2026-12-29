@@ -1,3 +1,7 @@
+/*
+ * Task 7: Basic Arithmetic Operations
+ */
+
 import java.util.Scanner;
 
 public class Task7 {

@@ -1,3 +1,7 @@
+/*
+ * Task 9: Math Operations with Static Import
+ */
+
 import static java.lang.Math.*;
 
 public class Task9{
